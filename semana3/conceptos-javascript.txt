@@ -1,7 +1,7 @@
 Conceptos básicos de JavaScript – Semana 3 Día 1
 
 Nombre del estudiante: Enilson Rafael Contreras Prieto
-Fecha: 30/04/2026
+Fecha: 01/05/2026
 Nombre de la rama: enilson_contreras
 
 Responde con tus propias palabras.
